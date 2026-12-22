@@ -1,0 +1,44 @@
+name: Monitor Geoserver
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 */2 * * *'
+
+concurrency:
+  group: monitor-geoserver
+  cancel-in-progress: false
+
+jobs:
+  monitor-geoserver:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    env:
+      INSTATUS_API_KEY: ${{ secrets.INSTATUS_API_KEY }}
+      INSTATUS_GEOSERVER_PAGE_ID: ${{ secrets.INSTATUS_GEOSERVER_PAGE_ID }}
+      GEOSERVER_COMPONENT_ID: ${{ secrets.GEOSERVER_COMPONENT_ID }}
+      INSTATUS_UNAVAILABLE_IMAGE_TEMPLATE_ID: ${{ secrets.INSTATUS_UNAVAILABLE_IMAGE_TEMPLATE_ID }}
+      INSTATUS_AVAILABLE_IMAGE_TEMPLATE_ID: ${{ secrets.INSTATUS_AVAILABLE_IMAGE_TEMPLATE_ID }}
+
+    steps:
+      # les tuiles testees viennent du depot : geoserver/instatus-geoserver-datatest.json
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          pip install --upgrade pip
+          pip install -r geoserver/hd/requirements.txt
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr
+
+      - name: Monitor Geoserver
+        run: |
+          export PYTHONPATH=$(pwd)
+          python geoserver/instatus_geoserver_monitoring.py
