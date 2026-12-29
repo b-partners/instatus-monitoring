@@ -1,7 +1,12 @@
-name: Monitor Geoserver
+name: Monitor Geoserver - Global status (2D API page)
 
 on:
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Tester sans mettre a jour Instatus'
+        type: boolean
+        default: false
   schedule:
     - cron: '0 */2 * * *'
 
@@ -46,4 +51,4 @@ jobs:
       - name: Monitor Geoserver
         run: |
           export PYTHONPATH=$(pwd)
-          python geoserver/instatus_geoserver_monitoring.py
+          python geoserver/instatus_geoserver_monitoring.py ${{ inputs.dry_run && '--dry-run' || '' }}

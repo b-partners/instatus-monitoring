@@ -1,7 +1,12 @@
-name: Monitor Geoserver LD layers
+name: Monitor Geoserver - LD layers (IGN)
 
 on:
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Tester sans mettre a jour Instatus'
+        type: boolean
+        default: false
   schedule:
     - cron: '*/5 * * * *'
 
@@ -43,4 +48,4 @@ jobs:
       - name: Monitor Geoserver LD layers
         run: |
           export PYTHONPATH=$(pwd)
-          python geoserver/ld/monitor_ld_layers.py
+          python geoserver/ld/monitor_ld_layers.py ${{ inputs.dry_run && '--dry-run' || '' }}

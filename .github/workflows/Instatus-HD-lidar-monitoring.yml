@@ -1,7 +1,12 @@
-name: Lidar Monitoring
+name: Monitor LiDAR HD
 
 on:
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Tester sans mettre a jour Instatus'
+        type: boolean
+        default: false
   schedule:
     # un controle telecharge environ 5 Go (hash des fichiers complets)
     - cron: '*/30 * * * *'
@@ -39,4 +44,4 @@ jobs:
       - name: Monitor Lidar
         run: |
           export PYTHONPATH=$(pwd)
-          python lidar/instatus_lidar_hd_monitoring.py
+          python lidar/instatus_lidar_hd_monitoring.py ${{ inputs.dry_run && '--dry-run' || '' }}

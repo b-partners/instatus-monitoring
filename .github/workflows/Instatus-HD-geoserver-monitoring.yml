@@ -1,7 +1,12 @@
-name: Monitor Geoserver HD layers
+name: Monitor Geoserver - HD layers
 
 on:
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Tester sans mettre a jour Instatus'
+        type: boolean
+        default: false
   schedule:
     - cron: '*/5 * * * *'
 
@@ -43,4 +48,4 @@ jobs:
       - name: Monitor Geoserver HD layers
         run: |
           export PYTHONPATH=$(pwd)
-          python geoserver/hd/monitor_hd_layers.py
+          python geoserver/hd/monitor_hd_layers.py ${{ inputs.dry_run && '--dry-run' || '' }}
