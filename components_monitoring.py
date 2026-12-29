@@ -99,9 +99,6 @@ def plan_updates(name, items, errors, components, incidents, texts):
         if not component:
             print(f"::warning::{item['layer']} : component {item['componentId']} not found on Instatus")
             continue
-        if component["status"] == "UNDERMAINTENANCE":
-            print(f"[SKIP] {item['layer']} : under maintenance")
-            continue
         entry = (item, error, component)
         incident_id = incidents.get(component["id"])
         if incident_id:
