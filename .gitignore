@@ -1,0 +1,7 @@
+lidar/hd/*.json
+lidar/__pycache__/
+geoserver/__pycache__/
+.idea/
+__pycache__/
+venv/
+aws-dataset/

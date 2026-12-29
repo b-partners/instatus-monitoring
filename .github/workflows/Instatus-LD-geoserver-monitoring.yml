@@ -5,17 +5,21 @@ on:
   schedule:
     - cron: '*/5 * * * *'
 
+concurrency:
+  group: monitor-geoserver-ld
+  cancel-in-progress: false
+
 jobs:
   monitor-ld-layers:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
 
     env:
-      AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
-      AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY_ID }}
       INSTATUS_API_KEY: ${{ secrets.INSTATUS_API_KEY }}
       INSTATUS_LD_LAYER_PAGE_ID: ${{ secrets.INSTATUS_LD_LAYER_PAGE_ID }}
-      INSTATUS_BUCKET: "instatus-bucket"
-      S3_KEY: "geoserver/ld/instatus-ld-datatest.json"
+      # tesseract est lance sur plusieurs images en parallele : un seul thread chacun
+      OMP_THREAD_LIMIT: 1
+      GEOSERVER_SECURE_LINK_SECRET: ${{ secrets.GEOSERVER_SECURE_LINK_SECRET }}
 
     steps:
       - name: Checkout repository
@@ -25,6 +29,8 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+          cache: 'pip'
+          cache-dependency-path: geoserver/hd/requirements.txt
 
       - name: Install dependencies
         run: |
@@ -37,4 +43,4 @@ jobs:
       - name: Monitor Geoserver LD layers
         run: |
           export PYTHONPATH=$(pwd)
-          python geoserver/ld/monitor_ld_layers.py ${{ env.INSTATUS_BUCKET }} ${{ env.S3_KEY }}
+          python geoserver/ld/monitor_ld_layers.py
