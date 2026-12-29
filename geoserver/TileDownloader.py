@@ -4,6 +4,8 @@ from collections import OrderedDict
 import mercantile
 from pyproj import Proj, transform
 
+from geoserver.secure_link import GEOSERVER_WMS_URL
+
 def xyz_to_bbox(x, y, z):
     epsg_4326 = Proj(init='epsg:4326')
     epsg_3857 = Proj(init='epsg:3857')
@@ -28,7 +30,7 @@ def xyz_to_bbox(x, y, z):
 class TileDownloader:
 
     def __init__(self):
-        self.geoserver = "http://35.181.83.111/geoserver/cite/wms"
+        self.geoserver = GEOSERVER_WMS_URL
 
     def download(self, ytile, xtile, zoom, server, layer):
         if server.lower() == "geoserver":
@@ -52,7 +54,8 @@ class TileDownloader:
                 "request": "GetMap",
                 "version": "1.3.0"
             }
-            url = requests.get(url=self.geoserver, params=params).url
+            # URL non signee : elle est enregistree dans le dataset, la signature est ajoutee a chaque controle
+            url = requests.Request("GET", self.geoserver, params=params).prepare().url
 
         print(f"URL: {url}")
         return url

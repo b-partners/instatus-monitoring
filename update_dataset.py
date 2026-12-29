@@ -5,7 +5,6 @@ import os
 import requests
 
 from geoserver.TileDownloader import TileDownloader
-from lidar.s3_conf import download_fileconf_from_s3, upload_config
 import mercantile
 
 # TODO: Tester sur des adresses à rajouter : Suisse, luxembourg
@@ -26,7 +25,6 @@ api_key = os.getenv('INSTATUS_API_KEY')
 INSTATUS_HD_IMAGES_PAGE_ID = os.getenv('INSTATUS_HD_IMAGES_PAGE_ID')
 INSTATUS_LD_IMAGES_PAGE_ID = os.getenv('INSTATUS_LD_IMAGES_PAGE_ID')
 INSTATUS_HD_POINTSCLOUD_PAGE_ID = os.getenv('INSTATUS_HD_POINTSCLOUD_PAGE_ID')
-s3_bucket = "instatus-bucket"
 
 def update_csv_and_dataset(dataset):
     address_csv_path = 'instatus-tested-addresses/instatus-addresses.csv'
@@ -38,17 +36,14 @@ def update_csv_and_dataset(dataset):
         for data in dataset:
             writer.writerow({"Addresses": data["address"]})
 
-    print("Update hd dataset and upload config to s3")
-    hd_file_path = update_hd_dataset(dataset)
-    upload_config(s3_bucket, hd_file_path, hd_file_path)
+    print("Update hd dataset")
+    update_hd_dataset(dataset)
 
-    print("Update ld dataset and upload config to s3")
-    ld_file_path = update_ld_dataset(dataset)
-    upload_config(s3_bucket, ld_file_path, ld_file_path)
+    print("Update ld dataset")
+    update_ld_dataset(dataset)
 
-    print("Update lidar dataset and upload config to s3")
-    lidar_file_path = update_lidar_dataset(dataset)
-    upload_config(s3_bucket, lidar_file_path, lidar_file_path)
+    print("Update lidar dataset")
+    update_lidar_dataset(dataset)
 
 def create_instatus_component(page_id, component_name):
     url = f"https://api.instatus.com/v1/{page_id}/components"
@@ -72,11 +67,7 @@ def create_instatus_component(page_id, component_name):
 
 
 def update_hd_dataset(dataset):
-    s3_bucket = 'instatus-bucket'
-    s3_conf_file_key = 'geoserver/hd/instatus-hd-datatest.json'
     output_path = 'geoserver/hd/instatus-hd-datatest.json'
-
-    download_fileconf_from_s3(s3_bucket, s3_conf_file_key, output_path)
 
     with open(output_path, 'r') as f:
         source_data = json.load(f)
@@ -96,25 +87,20 @@ def update_hd_dataset(dataset):
             source_data.append(new_data)
 
     with open(output_path, 'w') as f:
-        json.dump(source_data, f, indent=4)
+        json.dump(source_data, f, indent=2, ensure_ascii=False)
 
     return output_path
 
 def update_ld_dataset(dataset):
-    s3_bucket = 'instatus-bucket'
-    s3_conf_file_key = 'geoserver/ld/instatus-ld-datatest.json'
     output_path = 'geoserver/ld/instatus-ld-datatest.json'
-
-    download_fileconf_from_s3(s3_bucket, s3_conf_file_key, output_path)
 
     with open(output_path, 'r') as f:
         source_data = json.load(f)
-        print(source_data)
         for data in dataset:
             address = data["address"]
             layer = data["layer"]
             component_id = create_instatus_component(INSTATUS_LD_IMAGES_PAGE_ID, layer)
-            url = generate_geoserver_request_url_from_address(address, "FLUX_IGN_2023_20CM")
+            url = generate_geoserver_request_url_from_address(address, "FLUX_IGN_2025_20CM")
             new_data = {
                 "url": url,
                 "address": address,
@@ -125,16 +111,12 @@ def update_ld_dataset(dataset):
             source_data.append(new_data)
 
     with open(output_path, 'w') as f:
-        json.dump(source_data, f, indent=4)
+        json.dump(source_data, f, indent=2, ensure_ascii=False)
 
     return output_path
 
 def update_lidar_dataset(dataset):
-    s3_bucket = 'instatus-bucket'
-    s3_conf_file_key = 'lidar/instatus-lidar-datatest.json'
     output_path = 'lidar/instatus-lidar-datatest.json'
-
-    download_fileconf_from_s3(s3_bucket, s3_conf_file_key, output_path)
 
     with open(output_path, 'r') as f:
         source_data = json.load(f)
@@ -154,7 +136,7 @@ def update_lidar_dataset(dataset):
             source_data.append(new_data)
 
     with open(output_path, 'w') as f:
-        json.dump(source_data, f, indent=4)
+        json.dump(source_data, f, indent=2, ensure_ascii=False)
 
     return output_path
 

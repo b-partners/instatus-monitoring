@@ -1,0 +1,284 @@
+[
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=157995.3374654593%2C5402378.066625544%2C158033.5559796019%2C5402416.285139686&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "2 Rue de Cugnaux, 31300 Toulouse",
+    "layer": "HAUTE-GARONNE_2022_5cm",
+    "componentId": "cmlsgabyl00iylu8a8intf571"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=150886.6938349379%2C5467884.5998659395%2C150924.91234908052%2C5467922.818380082&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "15 Rue de la République, 82000 Montauban",
+    "layer": "TARN-ET-GARONNE_2020_5CM",
+    "componentId": "cmlsgacw500hr1qseqho3d9nh"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=261796.82187672865%2C5344515.236213665%2C261835.04039087123%2C5344553.45472781&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "D 6113, Saint-Jacques de la Conte, Montredon, Carcassonne, Aude, Occitania, Metropolitan France, 11000, France",
+    "layer": "PCRS (Carcassonne)",
+    "componentId": "cmlsgadur00i812d4vxz8qsa2"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=359024.72185547283%2C5363356.9636859605%2C359062.9403696154%2C5363395.182200105&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "Pole Sud Immobilier, 103, Boulevard de la Liberté, Béziers, Hérault, Occitania, Metropolitan France, 34500, France",
+    "layer": "HERAULT_2020_5cm",
+    "componentId": "cmlsgaenr00j0lu8a928iwxp0"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=514765.1669865194%2C5403983.244219532%2C514803.385500662%2C5404021.462733675&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "Arles, Bouches-du-Rhône, Provence-Alpes-Côte d'Azur, Metropolitan France, 13200, France",
+    "layer": "PCRS (Arles - Bouches-du-rhone)",
+    "componentId": "cmlsgaftu00m5ppga0ts74v1x"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=602782.4050568999%2C5350553.761448194%2C602820.6235710426%2C5350591.979962337&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "43.2530212,5.414941199999999",
+    "layer": "Marseille",
+    "componentId": "cmlsgah8n00j0itma31ti2l2b"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=781530.3957017845%2C5396186.667334445%2C781568.6142159272%2C5396224.885848586&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "12 Boulevard de la Croisette, 06400 Cannes",
+    "layer": "ALPES-MARITIMES_2024_5cm (Cannes)",
+    "componentId": "cmlsgaj1d00hriqewsfa3fhzu"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=-68716.88842837345%2C5601725.836393284%2C-68678.66991423085%2C5601764.054907427&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "8 Avenue du Général de Gaulle, 33520 Bruges",
+    "layer": "GIRONDE_2023_5CM",
+    "componentId": "cmlsgam4600j3itmaxaqron89"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=169155.14359509503%2C5644950.975888552%2C169193.36210923764%2C5644989.194402693&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "19100 Brive-la-Gaillarde, France",
+    "layer": "CORREZE",
+    "componentId": "cmlsgan1g00gy1yvk3i14rmsa"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=546830.5003521509%2C5607649.706085385%2C546868.7188662934%2C5607687.924599528&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "362 Rue Faventines, 26000 Valence, France",
+    "layer": "Auvergne_Rhone_Alpes_PCRS_5cm (Valence)",
+    "componentId": "cmlsgaora00kumk9egobb974f"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=18230.231246014537%2C5741261.631527874%2C18268.449760157124%2C5741299.850042016&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "4 Chez Brard, 16330 Vars, France",
+    "layer": "CHARENTE_2019_5cm (Vars)",
+    "componentId": "cmlsgapkj00h01yvk7bkleday"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=139382.9210780189%2C5753759.085652499%2C139421.1395921615%2C5753797.304166643&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "19 Rue Bernard Palissy, 87000 Limoges, France",
+    "layer": "PCRS (Limoges)",
+    "componentId": "cmlsgaqa600il12d4lk0t378x"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=537772.7125003574%2C5741758.472211727%2C537810.9310145001%2C5741796.6907258695&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "2 Place Bellecour, 69002 Lyon",
+    "layer": "RHONE_2023_5CM (Lyon)",
+    "componentId": "cmlsgar5100ggyghv1v9yhr7l"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=-131892.0923060716%2C5806080.231513702%2C-131853.873791929%2C5806118.450027845&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "158056 / -1.187168, 6 Bd Aristide Rondeau, 17000 La Rochelle, France",
+    "layer": "CHARENTE_MARITIME_2025_5CM",
+    "componentId": "cmlsgaty200h41yvk2mw6r8wf"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=-22854.671457267697%2C5935335.246343936%2C-22816.45294312511%2C5935373.464858078&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "XQ5V+GW9, 79100 Saint-Jean-de-Thouars",
+    "layer": "PCRS (Deux-Sèvres)",
+    "componentId": "cmlsgaw5m00lsqmpz6wfh4n8v"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=561086.0061273363%2C5994650.380293232%2C561124.2246414789%2C5994688.598807375&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "6 Place de la Libération, 21000 Dijon",
+    "layer": "COTE_D_OR_2024_5cm (Dijon)",
+    "componentId": "cmlsgay0800jhp10dfqqc87dw"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=-188799.45986438534%2C6117293.592176799%2C-188761.24135024275%2C6117331.81069094&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "La Chaîne, Châtillon-sur-Seiche, Noyal-Châtillon-sur-Seiche, Rennes, Ille-et-Vilaine, Brittany, Metropolitan France, 35230, France\n\n",
+    "layer": "PCRS (Rennes)",
+    "componentId": "cmlsgazok00hc1yvkgeekfkeg"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=-498063.6763062084%2C6171219.915631989%2C-498025.45779206586%2C6171258.134146133&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "40 Rue Victor Fenoux, 29200 Brest",
+    "layer": "FINISTERE_2024 (Brest)",
+    "componentId": "cmlsgb0h500jblu8abcky0yqn"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=-499210.23173048603%2C6172098.941457268%2C-499172.01321634353%2C6172137.159971413&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "9GR8+78R Brest, France",
+    "layer": "FINISTERE_2023_5cm (Brest)",
+    "componentId": "cmlsgb1c800mdppgac8do18is"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=-181881.9088045769%2C6383600.198722354%2C-181843.6902904343%2C6383638.417236495&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "110 Rue de la Duché, 50100 Cherbourg-en-Cotentin, France",
+    "layer": "MANCHE_2021_5CM",
+    "componentId": "cmlsgb2zp00ir12d4puncqg1i"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=122146.37119971166%2C6350961.587644582%2C122184.58971385422%2C6350999.806158726&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "76000 Rouen, France",
+    "layer": "PCRS (Rouen)",
+    "componentId": "cmlsgb4ly00j7itmanakfxn4d"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=219336.05266431323%2C6500625.289026956%2C219374.27117845585%2C6500663.5075411005&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "8X7C+56P Raye-sur-Authie, France",
+    "layer": "PCRS (Haut-de-france)",
+    "componentId": "cmlsgb5kt00jjp10d2t13i1og"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=339074.65747304185%2C6333113.541539992%2C339112.87598718447%2C6333151.760054135&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "3FC7+H9J Honnechy, France",
+    "layer": "Haut-de-france",
+    "componentId": "cmlsgb6ga00glyghv9sexce93"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=266230.16951726883%2C6252052.073043564%2C266268.38803141145%2C6252090.291557706&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "14 Rue Soleillet, 75020 Paris",
+    "layer": "PARIS",
+    "componentId": "cmlsgb77d00mgppgaxscmhh0z"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=279568.4309530321%2C6260307.272098363%2C279606.6494671747%2C6260345.490612505&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "11 Avenue du Colonel Fabien 2c 9319, Livry-Gargan, France",
+    "layer": "Seine-Saint-Denis",
+    "componentId": "cmlsgb83j00gnyghvhm0fjljp"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=263363.7809565748%2C6269709.02657744%2C263401.99947071733%2C6269747.245091582&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "106 Bd Jean Mermoz, 93380 Saint-Denis, France",
+    "layer": "Seine-Saint-Denis_2018_5cm",
+    "componentId": "cmlsgb8z600jpp10dlgx1w1zl"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=273529.9057185032%2C6237605.474697664%2C273568.1242326458%2C6237643.69321181&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "centre commercial Créteil Soleil, 94000 Créteil, France",
+    "layer": "VAL_DE_MARNE_2018_5cm",
+    "componentId": "cmlsgb9ua00gpyghvb2388inn"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=688353.6582221547%2C6294436.405227694%2C688391.8767362973%2C6294474.623741836&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "79 Rue Mazelle, 57000 Metz",
+    "layer": "MOSELLE_METZ_METROPOLE_2024_5CM",
+    "componentId": "cmlsgbdh300jbitmab3pvo5bd"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=686404.5140008827%2C6220789.328474928%2C686442.7325150253%2C6220827.54698907&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "38 Rue Sergent Blandan, 54000 Nancy, France",
+    "layer": "Meurthe-et-moselle_Grand-Nancy_2023_5cm",
+    "componentId": "cmlsgbefh00jdlu8aa6jv8fgp"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=867713.1450933209%2C6243414.688847339%2C867751.3636074634%2C6243452.907361481&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "2 Quai des Pêcheurs, 67500 Haguenau, France",
+    "layer": "Bas-Rhin_2023_5cm",
+    "componentId": "cmlsgbfaf00ib1qsevc727q4h"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=427397.643656563%2C5403562.840563964%2C427435.8621707056%2C5403601.059078106&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "32 Rue Robert Desnos, 34070 Montpellier",
+    "layer": "MONTPELLIER",
+    "componentId": "cmm1xqtet0axn3w7epjwsi2bf"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=17351.20542073501%2C5724254.392734421%2C17389.423934877595%2C5724292.611248565&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "Pl. de l'Hôtel de ville, 16000 Angoulême, France",
+    "layer": "CHARENTE_2025",
+    "componentId": "cmn76w14o05idh889yew6fxpq"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=-55684.3751057509%2C5447284.820743086%2C-55646.156591608305%2C5447323.039257228&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "7 Bd des Pyrénées, 40000 Mont-de-Marsan, France",
+    "layer": "LANDES_2025",
+    "componentId": "cmn78otfl05lhi6n5t611p8ib"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=-65315.4406696831%2C5595228.688989044%2C-65277.22215554052%2C5595266.907503187&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "15 Rue Jean Renaud Dandicolle, 33000 Bordeaux, France",
+    "layer": "GIRONDE_2025",
+    "componentId": "cmn7910il0mzvcjuodvom5x8u"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=515453.10024108604%2C6384517.443061772%2C515491.31875522865%2C6384555.661575918&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "49.64297027908714, 4.63089638034991",
+    "layer": "ARDENNES",
+    "componentId": "cmnppiqsn0cb5ksryaan4zd20"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=864044.1677356324%2C6203705.652653189%2C864082.3862497748%2C6203743.871167333&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "4 Rue René Descartes, 67000 Strasbourg",
+    "layer": "Bas-Rhin_2025_5cm",
+    "componentId": "cmnpqvpm000k3d0s2t8ut637m"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=792690.2018314203%2C6073686.267540106%2C792728.4203455629%2C6073724.486054248&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "16 Rue de Vendée, 68800 Vieux-Thann",
+    "layer": "Haut-Rhin_2024_5cm",
+    "componentId": "cmnpqvs730cnyksrymos18rbl"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=61034.96708571324%2C6192278.316924555%2C61073.18559985583%2C6192316.535438701&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "3 La Gare, 61400 Saint-Langis-lès-Mortagne",
+    "layer": "ORNE_5CM",
+    "componentId": "cmnpqvvno0qaow1g719nhwqso"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=-385280.8410714309%2C6229617.805241866%2C-385242.6225572883%2C6229656.023756007&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "PGMQ+4H5 Lannion",
+    "layer": "Cotes-d-Armor",
+    "componentId": "cmnpqvyd300il146y3jlyjj3n"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=131853.873791929%2C6030728.657643837%2C131892.0923060716%2C6030766.876157979&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "Route de la Thomassière, La Thomassière, Chambon-sur-Cisse, Valencisse, Blois, Loir-et-Cher, Centre-Val de Loire, Metropolitan France, 41190, France",
+    "layer": "Savoie-Enedis",
+    "componentId": "cmnpqw0zz00hpu3jpyi9jku3b"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=-65315.4406696831%2C5595228.688989044%2C-65277.22215554052%2C5595266.907503187&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "15 Rue Jean Renaud Dandicolle, 33000 Bordeaux, France",
+    "layer": "GIRONDE_2020_5cm",
+    "componentId": "cmnpqw3ly004cowevlngpbup2"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=17351.20542073501%2C5724254.392734421%2C17389.423934877595%2C5724292.611248565&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "Pl. de l'Hôtel de ville, 16000 Angoulême, France",
+    "layer": "Angouleme_2019",
+    "componentId": "cmnpqw6b60qiywyyouscd4dt6"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=723247.1616343377%2C5702049.4360175785%2C723285.3801484803%2C5702087.654531719&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "GF5W+MRW Grand-Aigueblanche",
+    "layer": "SAVOIE_2024_5CM",
+    "componentId": "cmnpqw8si004uayqb9pwmetlj"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=706048.830270173%2C5791480.759111234%2C706087.0487843156%2C5791518.977625377&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "389V+V42 Amancy",
+    "layer": "HAUTE-SAVOIE_2025_5cm",
+    "componentId": "cmnpqwe4000zeoa1o59nnhrto"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=244636.70902670658%2C6248000.9105444485%2C244674.9275408492%2C6248039.129058591&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "R5RX+J38 Garches",
+    "layer": "Haut-De-Seine_2018_5cm",
+    "componentId": "cmnpqwgj200xd33jumxhplnz1"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=692825.2243768375%2C5815558.423021064%2C692863.4428909802%2C5815596.641535209&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "46.2194790,6.2238254",
+    "layer": "SUISSE",
+    "componentId": "cmnr4nfij01kp106tdkjlqrjd"
+  },
+  {
+    "url": "https://geoserver.birdia.fr/geoserver/cite/wms?layers=FLUX_IGN_2025_20CM&format=image%2Fjpeg&width=1024&height=1024&bbox=683308.8143553331%2C6378631.791883816%2C683347.0328694757%2C6378670.010397959&srs=EPSG%3A3857&transparent=true&service=WMS&request=GetMap&version=1.3.0",
+    "address": "44 Bisserweg, 1238 Grund Luxembourg",
+    "layer": "LUXEMBOURG",
+    "componentId": "cmnr4nkua09abim3ykg839nc9"
+  }
+]

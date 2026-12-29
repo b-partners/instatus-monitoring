@@ -20,10 +20,8 @@ import json
 import os
 import sys
 
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "lidar"))
-
-from lidar.instatus_lidar_hd_monitoring import download_first_mb, monitor_lidar  # noqa: E402
-from threed.instatus_3d_monitoring import (  # noqa: E402
+from lidar.instatus_lidar_hd_monitoring import download_first_mb, monitor_lidar
+from threed.instatus_3d_monitoring import (
     DATASET_PATH, OPERATIONAL, OUTAGE, aggregate_status, build_session, fetch_active_incidents,
     fetch_components_statuses, log, update_instatus,
 )

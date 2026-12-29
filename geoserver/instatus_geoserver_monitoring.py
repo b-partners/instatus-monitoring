@@ -21,27 +21,22 @@ Usage :
 import argparse
 import json
 import os
-import re
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
+from urllib.parse import urlencode
 
-import cv2
-import numpy as np
-import requests
-
-from geoserver.is_image_corrupted import image_contains_failed_text, is_img_blank_or_black
+from geoserver.is_image_corrupted import find_image_error
+from geoserver.secure_link import GEOSERVER_WMS_URL, exit_if_signature_refused
 from threed.instatus_3d_monitoring import (
     EARTH_CIRCUMFERENCE, INSTATUS_BASE_URL_V1, INSTATUS_BASE_URL_V2, build_session, fetch_active_incidents,
     fetch_components_statuses, log,
 )
 
 NAME = "Geoserver"
-GEOSERVER_WMS_URL = os.environ.get("GEOSERVER_WMS_URL") or "http://35.181.83.111/geoserver/cite/wms"
 DATASET_PATH = "geoserver/instatus-geoserver-datatest.json"
 FAILURE_THRESHOLD = 20
 TILE_SIZE_PX = 1024
-CONNECT_TIMEOUT_S, READ_TIMEOUT_S = 10, 60
 # Decalage de la bbox hors de la grille XYZ, comme dans geodata (AreaPictureMapLayerAvailabilityChecker) : une bbox
 # alignee peut etre servie par le cache de tuiles (GeoWebCache) alors que la source est en panne.
 GRID_MISALIGNMENT_RATIO = 0.1
@@ -62,26 +57,7 @@ def find_tile_error(tile):
         "bbox": ",".join(repr(v) for v in off_grid_bbox(tile["x"], tile["y"], tile["z"])),
         "srs": "EPSG:3857", "transparent": "true", "service": "WMS", "request": "GetMap", "version": "1.3.0",
     }
-    try:
-        response = requests.get(GEOSERVER_WMS_URL, params=params, timeout=(CONNECT_TIMEOUT_S, READ_TIMEOUT_S))
-    except requests.exceptions.RequestException as e:
-        return f"geoserver injoignable ({type(e).__name__})"
-    if response.status_code != 200:
-        return f"HTTP {response.status_code}"
-    # le geoserver renvoie ses erreurs WMS en XML avec un statut 200
-    if not response.headers.get("Content-Type", "").startswith("image"):
-        text = re.sub(r"<[^>]*>", " ", response.text)
-        return f"erreur WMS : {' '.join(text.split())[:300]}"
-    if not response.content:
-        return "image vide"
-    image = cv2.imdecode(np.frombuffer(response.content, dtype=np.uint8), cv2.IMREAD_COLOR)
-    if image is None:
-        return "image illisible"
-    if is_img_blank_or_black(image):
-        return "image blanche ou noire"
-    if image_contains_failed_text(image):
-        return "image contenant un message d'erreur"
-    return None
+    return find_image_error(f"{GEOSERVER_WMS_URL}?{urlencode(params)}")
 
 
 def check_tile(tile):
@@ -144,6 +120,7 @@ def instatus_geoserver_monitoring(dataset_path, dry_run=False, workers=4):
     message = f"{len(tiles) - failures}/{len(tiles)} image(s) retrieved"
     print(f"{NAME} status={status} : {message}")
     write_step_summary(tiles, errors, status, message)
+    exit_if_signature_refused(errors)
 
     if dry_run:
         print("--dry-run : Instatus is not updated")

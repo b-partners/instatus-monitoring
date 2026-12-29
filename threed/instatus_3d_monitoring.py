@@ -84,8 +84,24 @@ class Progress:
             log(zone, f"[{self.done}/{self.total}] {status or 'SKIPPED'} : {message}")
 
 
+class RateLimitedSession(requests.Session):
+    """Session qui attend et reessaie sur un HTTP 429 : la requete a ete refusee, meme un POST peut etre renvoye."""
+    max_attempts, max_wait_s = 6, 60
+
+    def request(self, *args, **kwargs):
+        for attempt in range(1, self.max_attempts + 1):
+            response = super().request(*args, **kwargs)
+            if response.status_code != 429 or attempt == self.max_attempts:
+                return response
+            retry_after = response.headers.get("Retry-After", "")
+            wait = int(retry_after) if retry_after.isdigit() else 5 * 2 ** (attempt - 1)
+            wait = min(max(wait, 1), self.max_wait_s)
+            print(f"HTTP 429, attempt {attempt}/{self.max_attempts}, retry in {wait}s", flush=True)
+            time.sleep(wait)
+
+
 def build_session(headers=None):
-    session = requests.Session()
+    session = RateLimitedSession()
     session.headers.update(headers or {})
     retries = Retry(total=3, backoff_factor=2, status_forcelist=[502, 503, 504], allowed_methods=["GET"])
     adapter = HTTPAdapter(max_retries=retries)
