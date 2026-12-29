@@ -1,0 +1,50 @@
+name: Maintenance - All components (HD, LD, LiDAR)
+
+# uniquement a la main
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: 'start = mettre en maintenance, end = terminer la maintenance'
+        type: choice
+        options: ['start', 'end']
+        default: 'start'
+      page:
+        description: 'Page Instatus'
+        type: choice
+        options: ['LiDAR', 'HD', 'LD', 'Toutes']
+        default: 'LiDAR'
+      dry_run:
+        description: 'Tester sans rien modifier sur Instatus'
+        type: boolean
+        default: false
+
+concurrency:
+  group: maintenance
+  cancel-in-progress: false
+
+jobs:
+  maintenance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    env:
+      INSTATUS_API_KEY: ${{ secrets.INSTATUS_API_KEY }}
+      INSTATUS_HD_LAYER_PAGE_ID: ${{ secrets.INSTATUS_HD_LAYER_PAGE_ID }}
+      INSTATUS_LD_LAYER_PAGE_ID: ${{ secrets.INSTATUS_LD_LAYER_PAGE_ID }}
+      INSTATUS_LIDAR_HD_PAGE_ID: ${{ secrets.INSTATUS_LIDAR_HD_PAGE_ID }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install -r threed/requirements.txt
+
+      - name: Update components
+        run: python instatus_maintenance.py ${{ inputs.action }} --page=${{ inputs.page }} ${{ inputs.dry_run && '--dry-run' || '' }}

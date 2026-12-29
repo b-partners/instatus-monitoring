@@ -22,6 +22,8 @@ from threed.instatus_3d_monitoring import (
     INSTATUS_BASE_URL_V1, INSTATUS_BASE_URL_V2, OPERATIONAL, OUTAGE, build_session, fetch_active_incidents, log,
 )
 
+MAINTENANCE = "UNDERMAINTENANCE"
+
 
 def load_dataset(path):
     with open(path, encoding="utf-8") as f:
@@ -84,10 +86,10 @@ def update_incident(session, page_id, incident_id, status, message, statuses, no
     }, timeout=60).raise_for_status()
 
 
-def set_operational(session, page_id, component):
+def set_status(session, page_id, component, status):
     # les champs existants sont renvoyes : la doc ne dit pas si un corps partiel les conserve
     body = {k: component[k] for k in ("name", "description", "order", "showUptime") if component.get(k) is not None}
-    session.put(f"{INSTATUS_BASE_URL_V2}/{page_id}/components/{component['id']}", json={**body, "status": OPERATIONAL},
+    session.put(f"{INSTATUS_BASE_URL_V2}/{page_id}/components/{component['id']}", json={**body, "status": status},
                 timeout=60).raise_for_status()
 
 
@@ -99,6 +101,9 @@ def plan_updates(name, items, errors, components, incidents, texts):
         if not component:
             print(f"::warning::{item['layer']} : component {item['componentId']} not found on Instatus")
             continue
+        if component["status"] == MAINTENANCE:
+            print(f"[SKIP] {item['layer']} : under maintenance")
+            continue
         entry = (item, error, component)
         incident_id = incidents.get(component["id"])
         if incident_id:
@@ -107,7 +112,7 @@ def plan_updates(name, items, errors, components, incidents, texts):
             new_failures.append(item)
         elif not error and component["status"] == OUTAGE:
             actions.append((f"[RESET] {item['layer']} : OPERATIONAL, no open incident",
-                            lambda s, p, c=component: set_operational(s, p, c)))
+                            lambda s, p, c=component: set_status(s, p, c, OPERATIONAL)))
 
     for incident_id, entries in by_incident.items():
         failing = [item for item, error, _ in entries if error]
