@@ -17,7 +17,7 @@ TOKEN_TTL_S = 300
 
 def sign_geoserver_url(url):
     """URL vers GEOSERVER_WMS_URL avec les memes parametres WMS que url, plus token et expires."""
-    secret = os.environ.get("GEOSERVER_SECURE_LINK_SECRET")
+    secret = os.environ.get("GEOSERVER_SECURE_LINK_SECRET", "").strip()
     if not secret:
         # sans secret tout repond 403 : mieux vaut arreter le job que signaler de fausses pannes sur Instatus
         raise SystemExit("GEOSERVER_SECURE_LINK_SECRET is missing, geoserver requests can not be signed")

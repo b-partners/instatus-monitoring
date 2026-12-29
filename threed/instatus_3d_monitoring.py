@@ -102,7 +102,8 @@ class RateLimitedSession(requests.Session):
 
 def build_session(headers=None):
     session = RateLimitedSession()
-    session.headers.update(headers or {})
+    # un secret GitHub colle avec un retour a la ligne final rendrait l'en-tete invalide
+    session.headers.update({name: value.strip() for name, value in (headers or {}).items()})
     retries = Retry(total=3, backoff_factor=2, status_forcelist=[502, 503, 504], allowed_methods=["GET"])
     adapter = HTTPAdapter(max_retries=retries)
     session.mount("https://", adapter)
